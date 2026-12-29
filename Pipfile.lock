@@ -1,7 +1,7 @@
 {
     "_meta": {
         "hash": {
-            "sha256": "6e49f3e043479c1e99dbabca54178815523569267178eb016921553b6751d81c"
+            "sha256": "6467370692b3dfa64b53468b01a433afdf888dc54be32d1fa5e434e24a1a4cfe"
         },
         "pipfile-spec": 6,
         "requires": {
@@ -201,12 +201,12 @@
         },
         "asgiref": {
             "hashes": [
-                "sha256:034cc8cbf72d00553b4be256703ac545120b4e50af13b49dec99da899aeeecb4",
-                "sha256:f9596a2434512686473d50f96ff6207fbba49ae1a785dfac614df4aeb085674d"
+                "sha256:3304fce373d20fcfe5aa986f489e93981e8ef83a002c6fa2525d7a549048f928",
+                "sha256:45b323f140cf35211151344b25541a7221a54ac103353dff0eb9ef3a70817bf9"
             ],
             "index": "pypi",
             "markers": "python_version >= '3.11'",
-            "version": "==3.13.0"
+            "version": "==3.14.0"
         },
         "attrs": {
             "hashes": [
@@ -2386,12 +2386,11 @@
         },
         "asgiref": {
             "hashes": [
-                "sha256:034cc8cbf72d00553b4be256703ac545120b4e50af13b49dec99da899aeeecb4",
-                "sha256:f9596a2434512686473d50f96ff6207fbba49ae1a785dfac614df4aeb085674d"
+                "sha256:3304fce373d20fcfe5aa986f489e93981e8ef83a002c6fa2525d7a549048f928",
+                "sha256:45b323f140cf35211151344b25541a7221a54ac103353dff0eb9ef3a70817bf9"
             ],
-            "index": "pypi",
             "markers": "python_version >= '3.11'",
-            "version": "==3.13.0"
+            "version": "==3.14.0"
         },
         "babel": {
             "hashes": [
@@ -3344,12 +3343,11 @@
     "redis-channels-cache": {
         "asgiref": {
             "hashes": [
-                "sha256:034cc8cbf72d00553b4be256703ac545120b4e50af13b49dec99da899aeeecb4",
-                "sha256:f9596a2434512686473d50f96ff6207fbba49ae1a785dfac614df4aeb085674d"
+                "sha256:3304fce373d20fcfe5aa986f489e93981e8ef83a002c6fa2525d7a549048f928",
+                "sha256:45b323f140cf35211151344b25541a7221a54ac103353dff0eb9ef3a70817bf9"
             ],
-            "index": "pypi",
             "markers": "python_version >= '3.11'",
-            "version": "==3.13.0"
+            "version": "==3.14.0"
         },
         "channels": {
             "hashes": [
