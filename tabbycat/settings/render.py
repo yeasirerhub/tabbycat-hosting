@@ -82,6 +82,11 @@ else:
     CACHES = postgres_database_cache()
     CHANNEL_LAYERS = postgres_channel_layers(DATABASES['default'])
 
+# Store login sessions in the database (django_session table). The database
+# cache table can lose entries between requests, which logs users out again
+# right after they sign in.
+SESSION_ENGINE = 'django.contrib.sessions.backends.db'
+
 # ==============================================================================
 # Sentry
 # ==============================================================================
